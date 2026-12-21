@@ -22,6 +22,7 @@ _Last updated 2026-12-21T13:10:50Z_
 | File | Format | What |
 |---|---|---|
 | [`feeds/ips.txt`](feeds/ips.txt) | one IPv4 per line | Sources with risk score ≥ 45 over the last 7 days (brute force, command execution, payload drops) |
+| [`feeds/ips_all.txt`](feeds/ips_all.txt) | one IPv4 per line | **Every** source IP that touched a honeypot port in the last 7 days, no risk threshold. Bigger and noisier |
 | [`feeds/hashes.txt`](feeds/hashes.txt) | one SHA-256 per line | Payloads captured by the honeypot and flagged by at least one VirusTotal engine |
 | [`feeds/urls_defanged.txt`](feeds/urls_defanged.txt) | one URL per line, **defanged** | Malware download URLs seen in attacker commands |
 | [`feeds/stix.json`](feeds/stix.json) | STIX 2.1 bundle | IP and hash indicators for MISP, OpenCTI, Sentinel |
@@ -31,6 +32,7 @@ Lines starting with `#` are comments. Raw links for blocklists:
 
 ```
 https://raw.githubusercontent.com/shucayb-sec/honeypot-threat-intel/main/feeds/ips.txt
+https://raw.githubusercontent.com/shucayb-sec/honeypot-threat-intel/main/feeds/ips_all.txt
 https://raw.githubusercontent.com/shucayb-sec/honeypot-threat-intel/main/feeds/hashes.txt
 ```
 
@@ -44,6 +46,9 @@ They point at live malware: only fetch them inside a sandbox.
   internet-measurement scanners (Shodan, Censys and similar) and compromised
   hosts that are also used legitimately. Prefer alerting or rate-limiting
   over hard blocking, and allow-list your own infrastructure.
+- `ips.txt` is the short, high-confidence list. `ips_all.txt` is everything
+  that connected, so it suits alerting, enrichment or rate-limiting better
+  than hard blocking.
 - IPs churn quickly. Pull daily; don't keep old copies as a permanent blocklist.
 - One honeypot sees a small slice of the internet. Combine with other sources.
 - No warranty. See the licence.

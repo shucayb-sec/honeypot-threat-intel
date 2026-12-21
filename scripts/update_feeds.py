@@ -24,6 +24,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -41,7 +43,10 @@ TIMEOUT = 60
 MIN_PREV = 20
 MIN_RATIO = 0.3
 # The IP feed should never be empty on a live honeypot.
-REQUIRE_NONEMPTY = {"ips"}
+REQUIRE_NONEMPTY = {"ips", "ips_all"}
+# The API answers 503 for a few minutes after a restart while caches warm.
+RETRIES = 4
+RETRY_SEC = int(os.environ.get("FEED_RETRY_SEC", "60"))
 
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 STATS_START, STATS_END = "<!-- STATS:START -->", "<!-- STATS:END -->"
@@ -53,10 +58,19 @@ class FeedError(Exception):
 
 def fetch(path: str) -> str:
     req = urllib.request.Request(BASE + path, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-        if r.status != 200:
-            raise FeedError(f"{path}: HTTP {r.status}")
-        return r.read().decode("utf-8", "replace")
+    for attempt in range(1, RETRIES + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code not in (502, 503, 504) or attempt == RETRIES:
+                raise FeedError(f"{path}: HTTP {e.code}") from None
+        except (urllib.error.URLError, TimeoutError) as e:
+            if attempt == RETRIES:
+                raise FeedError(f"{path}: {e}") from None
+        print(f"{path}: not ready (attempt {attempt}/{RETRIES}), retrying in {RETRY_SEC}s", file=sys.stderr)
+        time.sleep(RETRY_SEC)
+    raise FeedError(f"{path}: gave up")
 
 
 def data_lines(text: str) -> list[str]:
@@ -135,8 +149,9 @@ def main() -> int:
     meta = json.loads(fetch("/feeds/metadata"))
     feeds_meta = meta.get("feeds", {})
 
-    ips = sorted({v for v in data_lines(fetch("/feeds/ips.txt")) if ip_ok(v)},
-                 key=lambda s: tuple(int(o) for o in s.split(".")))
+    ip_key = lambda s: tuple(int(o) for o in s.split("."))
+    ips = sorted({v for v in data_lines(fetch("/feeds/ips.txt")) if ip_ok(v)}, key=ip_key)
+    ips_all = sorted({v for v in data_lines(fetch("/feeds/ips_all.txt")) if ip_ok(v)}, key=ip_key)
     hashes = sorted({v.lower() for v in data_lines(fetch("/feeds/hashes.txt")) if SHA256_RE.match(v.lower())})
     urls = sorted({v for v in data_lines(fetch("/feeds/urls.txt")) if url_ok(v)})
 
@@ -152,14 +167,20 @@ def main() -> int:
     stix["objects"] = kept
 
     guard("ips", "ips.txt", ips)
+    guard("ips_all", "ips_all.txt", ips_all)
     guard("hashes", "hashes.txt", hashes)
     guard("urls", "urls_defanged.txt", urls)
 
     min_risk = feeds_meta.get("ips", {}).get("min_risk_score", "?")
     min_vt = feeds_meta.get("hashes", {}).get("min_vt_malicious", "?")
+    all_days = feeds_meta.get("ips_all", {}).get("window_days", "?")
     outputs = {
         "ips.txt": header("Honeypot attacker IPv4 addresses", len(ips),
                           [f"threshold: risk_score >= {min_risk} over 7 days"]) + "".join(i + "\n" for i in ips),
+        "ips_all.txt": header("ALL attacker IPv4 addresses seen by the honeypot (no risk threshold)", len(ips_all),
+                              [f"window: last {all_days} days, any connection to a honeypot port",
+                               "includes research scanners; prefer rate-limit/alert over hard block"])
+                       + "".join(i + "\n" for i in ips_all),
         "hashes.txt": header("SHA-256 of malware payloads captured by the honeypot", len(hashes),
                              [f"threshold: VirusTotal malicious >= {min_vt}"]) + "".join(h + "\n" for h in hashes),
         "urls_defanged.txt": header("Malware download URLs from attacker commands (DEFANGED)", len(urls),
@@ -181,22 +202,23 @@ def main() -> int:
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     (OUT / "metadata.json").write_text(json.dumps({
         "updated": now, "source": BASE,
-        "counts": {"ips": len(ips), "hashes": len(hashes), "urls": len(urls),
+        "counts": {"ips": len(ips), "ips_all": len(ips_all), "hashes": len(hashes), "urls": len(urls),
                    "stix_objects": len(kept)},
-        "thresholds": {"min_risk_score": min_risk, "min_vt_malicious": min_vt},
+        "thresholds": {"min_risk_score": min_risk, "min_vt_malicious": min_vt,
+                       "ips_all_window_days": all_days},
     }, indent=2) + "\n")
 
     if README.exists():
         text = README.read_text()
         if STATS_START in text and STATS_END in text:
             stats = (f"{STATS_START}\n| Feed | Indicators |\n|---|---|\n"
-                     f"| IPs | {len(ips):,} |\n| Hashes | {len(hashes):,} |\n| URLs | {len(urls):,} |\n\n"
+                     f"| High-risk IPs | {len(ips):,} |\n| All attacker IPs | {len(ips_all):,} |\n| Hashes | {len(hashes):,} |\n| URLs | {len(urls):,} |\n\n"
                      f"_Last updated {now}_\n{STATS_END}")
             pre, rest = text.split(STATS_START, 1)
             post = rest.split(STATS_END, 1)[1]
             README.write_text(pre + stats + post)
 
-    print(f"updated {', '.join(changed)}: ips={len(ips)} hashes={len(hashes)} urls={len(urls)}")
+    print(f"updated {', '.join(changed)}: ips={len(ips)} ips_all={len(ips_all)} hashes={len(hashes)} urls={len(urls)}")
     return 0
 
 
