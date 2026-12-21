@@ -1,0 +1,43 @@
+name: Update threat feeds
+
+on:
+  schedule:
+    - cron: "17 6 * * *"     # daily 06:17 UTC (off the hour: GitHub's queue is busiest at :00)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write            # commit the refreshed feeds; nothing else
+
+concurrency:
+  group: update-feeds
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and validate feeds
+        env:
+          FEED_BASE_URL: https://api.shucayb.com
+          # Optional repo secret: extra IPs/CIDRs that must never be published.
+          FEED_EXCLUDE_IPS: ${{ secrets.FEED_EXCLUDE_IPS }}
+        run: python scripts/update_feeds.py
+
+      - name: Commit if changed
+        run: |
+          git add feeds README.md
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "feeds: update $(date -u +%F)"
+          git push
