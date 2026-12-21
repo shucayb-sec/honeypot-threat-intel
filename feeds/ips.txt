@@ -1,0 +1,9 @@
+# Honeypot attacker IPv4 addresses
+# source: https://api.shucayb.com  (honeypot network, see README)
+# threshold: risk_score >= 45 over 7 days
+# count: 5
+36.74.214.0
+110.38.15.245
+153.117.67.34
+162.243.243.36
+202.9.122.175

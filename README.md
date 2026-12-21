@@ -8,7 +8,13 @@ Collected by [honeypot-soc](https://github.com/shucayb-sec/honeypot-soc)
 by GitHub Actions from the public API at `https://api.shucayb.com/feeds/`.
 
 <!-- STATS:START -->
-_Stats appear after the first run._
+| Feed | Indicators |
+|---|---|
+| IPs | 5 |
+| Hashes | 8 |
+| URLs | 63 |
+
+_Last updated 2026-12-21T13:10:50Z_
 <!-- STATS:END -->
 
 ## Feeds
