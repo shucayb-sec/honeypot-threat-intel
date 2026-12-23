@@ -52,7 +52,7 @@ They point at live malware: only fetch them inside a sandbox.
   than hard blocking.
 - IPs churn quickly. Pull daily; don't keep old copies as a permanent blocklist.
 - One honeypot sees a small slice of the internet. Combine with other sources.
-- No warranty. See the licence.
+- No warranty.
 
 ## How it's updated
 
@@ -67,8 +67,4 @@ UTC and on demand. [`scripts/update_feeds.py`](scripts/update_feeds.py)
    (for example while the API restarts). The run fails and yesterday's data stays.
 4. Commits only when indicators actually change.
 
-## Licence
-
-Data in `feeds/`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-Attribute as "Shucayb honeypot-threat-intel". Code in `scripts/` and
-`.github/`: MIT (see [LICENSE](LICENSE)).
+Licence: MIT
