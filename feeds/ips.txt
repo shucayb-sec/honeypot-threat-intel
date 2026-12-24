@@ -2,6 +2,6 @@
 # source: https://api.shucayb.com  (honeypot network, see README)
 # threshold: risk_score >= 45 over 7 days
 # count: 3
-36.74.214.0
+14.204.177.227
 162.243.243.36
 202.9.122.175
