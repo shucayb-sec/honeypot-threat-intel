@@ -1,19 +1,19 @@
 {
- "id": "bundle--281b819d-5801-49f3-925b-ee7a70d851c1",
+ "id": "bundle--ad4969af-1089-4f9c-a3a8-696b801f6bb8",
  "objects": [
   {
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "description": "Indicators observed attacking an internet-exposed honeypot network (Cowrie SSH + porttrap multi-port sensors).",
    "id": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "identity_class": "system",
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "shucayb.com honeypot network",
    "spec_version": "2.1",
    "type": "identity"
   },
   {
    "confidence": 65,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Observed events=1564 commands=1290 payloads=0 logins=137 abuseipdb=0",
    "id": "indicator--6ae298d8-63b6-5a24-bc82-420077265e07",
@@ -24,17 +24,17 @@
     "honeypot",
     "compromise"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Honeypot attacker 202.9.122.175 (High risk)",
    "pattern": "[ipv4-addr:value = '202.9.122.175']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 48,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Observed events=24 commands=6 payloads=0 logins=1 abuseipdb=100",
    "id": "indicator--d19a3b62-968f-5bbc-a609-83a801e562fb",
@@ -45,17 +45,38 @@
     "honeypot",
     "compromise"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Honeypot attacker 162.243.243.36 (High risk)",
    "pattern": "[ipv4-addr:value = '162.243.243.36']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
+  },
+  {
+   "confidence": 46,
+   "created": "2026-12-26T13:13:24.000Z",
+   "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
+   "description": "Observed events=39 commands=9 payloads=0 logins=15 abuseipdb=48",
+   "id": "indicator--8c16ba57-6dbf-534d-b3b6-f60a91644fbf",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "labels": [
+    "honeypot",
+    "compromise"
+   ],
+   "modified": "2026-12-26T13:13:24.000Z",
+   "name": "Honeypot attacker 46.101.108.223 (High risk)",
+   "pattern": "[ipv4-addr:value = '46.101.108.223']",
+   "pattern_type": "stix",
+   "spec_version": "2.1",
+   "type": "indicator",
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 45,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Observed events=179 commands=52 payloads=0 logins=74 abuseipdb=18",
    "id": "indicator--ec0b7aec-e1d6-5922-b126-b0010951d009",
@@ -66,17 +87,17 @@
     "honeypot",
     "compromise"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Honeypot attacker 14.204.177.227 (High risk)",
    "pattern": "[ipv4-addr:value = '14.204.177.227']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=42",
    "id": "indicator--60a06eed-3cc7-58e4-bb1f-fdb8d30d69a4",
@@ -87,17 +108,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 6d1fe6ab3cd04ca5\u2026 (trojan.ircbot/shell)",
    "pattern": "[file:hashes.'SHA-256' = '6d1fe6ab3cd04ca5d1ab790339ee2b6577553bc042af3b7587ece0c195267c9b']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=32",
    "id": "indicator--3f43558a-6d12-52d2-8791-905cab140f6d",
@@ -108,17 +129,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload a8460f446be54041\u2026 (trojan.shell/malkey)",
    "pattern": "[file:hashes.'SHA-256' = 'a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=41",
    "id": "indicator--52fcd541-2dbd-54f8-afcd-8d27a57ae020",
@@ -129,17 +150,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 595a0565461528e3\u2026 (trojan.ircbot/shell)",
    "pattern": "[file:hashes.'SHA-256' = '595a0565461528e335b8a4c3e93f305bec04089c04a641c233e28a26ffca40d6']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 80,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=20",
    "id": "indicator--ab406478-a53a-5312-a7e0-2285c6758947",
@@ -150,17 +171,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 482ce2cc1231f144\u2026 (miner.shell/abadware)",
    "pattern": "[file:hashes.'SHA-256' = '482ce2cc1231f144f138819f6bd7d3c80be98b9f3eae2ffaa5c2ac68cb935452']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 46,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=3",
    "id": "indicator--d02b220e-2740-5b94-84af-cdb8d2d23936",
@@ -171,17 +192,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload fc5b21edc9b1cf6f\u2026 (downloader.shell)",
    "pattern": "[file:hashes.'SHA-256' = 'fc5b21edc9b1cf6f39d6e8fbe381fc49035d590bd897e710cd49653fd4fcdd84']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=39",
    "id": "indicator--1815889c-ab2f-537c-989d-42454184298d",
@@ -192,17 +213,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload cf65f015a0c82f98\u2026 (trojan.ircbot/shell)",
    "pattern": "[file:hashes.'SHA-256' = 'cf65f015a0c82f982c0dcbdd3755b37cf720f344a6649642b6d27dbdbac207d5']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=38",
    "id": "indicator--37ba9ea4-ad32-5c7e-8c65-81da19fdd936",
@@ -213,17 +234,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 9cbbeb3f16791eb7\u2026 (trojan.ircbot/bash)",
    "pattern": "[file:hashes.'SHA-256' = '9cbbeb3f16791eb75f9dd1311268e2d6f584d442320b1ff453c5e12903b30f7b']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=39",
    "id": "indicator--c58ac5f6-5551-583e-bbe2-1a6226f97c1a",
@@ -234,17 +255,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 75300610d2c17b6e\u2026 (trojan.ircbot/bash)",
    "pattern": "[file:hashes.'SHA-256' = '75300610d2c17b6e65766babd1878ef1d933eabeb78e50b9487fbb1a9572b7fc']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=40",
    "id": "indicator--9130f3ab-c1af-5ed1-8743-ebfa5b5cff6a",
@@ -255,17 +276,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 8ee57538c54d9111\u2026 (trojan.ircbot/bash)",
    "pattern": "[file:hashes.'SHA-256' = '8ee57538c54d91114aaf824330878c6bca5e905f32a7d4ee7517e1efd364e19c']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=39",
    "id": "indicator--0f802a6a-751c-522c-9be9-3e8ba8f6be5a",
@@ -276,17 +297,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload ef5c9406cd1b9c99\u2026 (trojan.ircbot/bash)",
    "pattern": "[file:hashes.'SHA-256' = 'ef5c9406cd1b9c99f30d32317cab5565ff1d1d912265a7400365016abca21a2e']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=36",
    "id": "indicator--f99f6c08-4096-52fa-b452-d9028a54bd92",
@@ -297,17 +318,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload a505de0af54408dc\u2026 (trojan.malpack/rootkit)",
    "pattern": "[file:hashes.'SHA-256' = 'a505de0af54408dcde2f869608398a409908543a43fad15397a342b2200f8a52']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=42",
    "id": "indicator--f4247e50-eb48-5875-9242-fac1c0aee77e",
@@ -318,17 +339,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 3974a1757c786c61\u2026 (trojan.multiverze/usblgd26)",
    "pattern": "[file:hashes.'SHA-256' = '3974a1757c786c61c5cec40d6f3af66aec799459cc51af15dca88ac3c927115d']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=43",
    "id": "indicator--68cb21f0-b279-59ac-894a-f0b1851b0504",
@@ -339,17 +360,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload c6d07f9aab66d6d4\u2026 (trojan.multiverze/malxmr)",
    "pattern": "[file:hashes.'SHA-256' = 'c6d07f9aab66d6d499849b1c0682a62e62c679b23484cebbd00b35d56062c641']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=39",
    "id": "indicator--fd6f67c5-0ea3-5b2f-b1f1-7ad2457aaac3",
@@ -360,17 +381,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload a34ba470bf2876fd\u2026 (trojan.ircbot/bash)",
    "pattern": "[file:hashes.'SHA-256' = 'a34ba470bf2876fd6808f5efb011777d669a65a34546bfa0fe3fec2f869ee493']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=39",
    "id": "indicator--1453d555-509a-5723-9bb8-69f18d394de6",
@@ -381,17 +402,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload b1a6ad184d939df7\u2026 (trojan.ircbot/shell)",
    "pattern": "[file:hashes.'SHA-256' = 'b1a6ad184d939df7dc9a5070fba8f85c3b635b82db7eb6774db1fc808b4d2bd2']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=44",
    "id": "indicator--bfb68705-aac0-5838-a6c4-0e30fa51a73f",
@@ -402,17 +423,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload df77fa417aee26c6\u2026 (trojan.multiverze/r002c0de926)",
    "pattern": "[file:hashes.'SHA-256' = 'df77fa417aee26c656609dfb92a3f982dc70077e24de46915bb0360b40bd837a']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=30",
    "id": "indicator--581ff6f2-76ad-5baf-97bc-9bade0d8ff86",
@@ -423,17 +444,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 86d162d2e4ae90da\u2026 (trojan.ddos/ddosagent)",
    "pattern": "[file:hashes.'SHA-256' = '86d162d2e4ae90daad260faa7df25be2e28bc70a97d0d0548d80a670177a2739']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=29",
    "id": "indicator--3221fc56-dd53-5a29-b281-a887375d1e5a",
@@ -444,17 +465,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 5bf67d64e94a8ed6\u2026 (trojan.ddos/multiverze)",
    "pattern": "[file:hashes.'SHA-256' = '5bf67d64e94a8ed6b81a0855fee52626eb0f4caf1772518fc2404883030451c2']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 48,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=4",
    "id": "indicator--433f26c4-6ee9-5d1a-bf00-c79e0b9120cd",
@@ -465,17 +486,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 2ae27d67d70720ca\u2026 (downloader.bash/shell)",
    "pattern": "[file:hashes.'SHA-256' = '2ae27d67d70720cac0812277773fb535bca2c6abdab0baef4b3f30e7c86c1b7e']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=36",
    "id": "indicator--f0c0f6d3-42a3-5378-8a34-c571252e7f02",
@@ -486,17 +507,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 16d2c6ba9f50511f\u2026 (7a82rus.exe)",
    "pattern": "[file:hashes.'SHA-256' = '16d2c6ba9f50511f507955ed4d4b9a7d804e8cf13cc56450d4b1f2480d2d78db']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=39",
    "id": "indicator--eeba7a70-fcf8-58e6-868f-bd92c4aaab23",
@@ -507,17 +528,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload d7f98e379c400c13\u2026 (trojan.malxmr/usblhf26)",
    "pattern": "[file:hashes.'SHA-256' = 'd7f98e379c400c13340781ccb65017c000330824ea26680866b9d3e43d641721']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=40",
    "id": "indicator--a41bf3ba-13e1-5128-8fe7-a555b968ac83",
@@ -528,17 +549,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 1ece1d43b28e3b38\u2026 (trojan.ircbot/shell)",
    "pattern": "[file:hashes.'SHA-256' = '1ece1d43b28e3b38f2941bcb8a658067238abdfef0ce6f82f99d444b830dee90']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=41",
    "id": "indicator--9d8151d4-20a6-5419-8a5a-7640e86d140c",
@@ -549,17 +570,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload da9dcb6f0755fe35\u2026 (miner.multiverze/r06ec0djr26)",
    "pattern": "[file:hashes.'SHA-256' = 'da9dcb6f0755fe35665700c25d6b0d4f7cd03c79cbf7a00b9f242b8f0cdac06e']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=39",
    "id": "indicator--851806aa-cbeb-562e-a0e9-b3cdd6b66609",
@@ -570,17 +591,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload b1b8308d882329d9\u2026 (trojan.ircbot/bash)",
    "pattern": "[file:hashes.'SHA-256' = 'b1b8308d882329d9d10fed76e51cbdcba10a899abeeda81cda4764f61a4804d1']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=38",
    "id": "indicator--2fd941d7-7395-5928-8df7-1ec1dab1fe99",
@@ -591,17 +612,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload adb13fc2792b8d9b\u2026 (miner.multiverze/siggen)",
    "pattern": "[file:hashes.'SHA-256' = 'adb13fc2792b8d9bbacff1d2e1bd76832a7ac6dc2abcfe708d3c865a822aeefb']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=36",
    "id": "indicator--49c8cdf1-a8cc-50bb-8dff-2821e64267e5",
@@ -612,17 +633,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload b23b05b3520a231e\u2026 (miner.multiverze/abrisk)",
    "pattern": "[file:hashes.'SHA-256' = 'b23b05b3520a231e7ac2b234bd23bc94852dcdcf14d771c4b5803cb494421c9b']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=40",
    "id": "indicator--f479ce16-ed22-5631-b9f1-f9473168dfac",
@@ -633,17 +654,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 0670da04a700a5e7\u2026 (miner.multiverze/usblf426)",
    "pattern": "[file:hashes.'SHA-256' = '0670da04a700a5e7ec0ca80de285d75985116b669dc02c61cebfc22b5b3edab3']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=40",
    "id": "indicator--0bac7d2b-8180-57a9-9e40-ad3ac685b8a1",
@@ -654,17 +675,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload d15c1e8520faefb8\u2026 (trojan.multiverze/usblfb26)",
    "pattern": "[file:hashes.'SHA-256' = 'd15c1e8520faefb847da3b65dafcf238b7084850190ce45ef46684edf0c98dfe']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=41",
    "id": "indicator--99b2b0c9-a011-5872-b3bb-595603976139",
@@ -675,17 +696,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload d946dbc57684f968\u2026 (trojan.ircbot/bash)",
    "pattern": "[file:hashes.'SHA-256' = 'd946dbc57684f968666466909956619625332e869731f95d11152fd48d104fad']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=30",
    "id": "indicator--77d72aea-b38d-5184-97b4-74641306eccd",
@@ -696,17 +717,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 0548101ccc07a3a0\u2026",
    "pattern": "[file:hashes.'SHA-256' = '0548101ccc07a3a055da3167b7fc49bd29eba3cf0c0b8167b07f10f78a47fd7f']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=37",
    "id": "indicator--479e525e-c9bc-51a6-b1fd-333ba6eecc73",
@@ -717,17 +738,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 034e1c5d16f80f7f\u2026 (miner.multiverze/abminer)",
    "pattern": "[file:hashes.'SHA-256' = '034e1c5d16f80f7f8e27acc924d80882f88c7f67f3452d69507e6a25b794f8d3']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=39",
    "id": "indicator--e625b7f6-3e63-56cc-aaee-b41c081b046b",
@@ -738,17 +759,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 3d594ae09c50f0a6\u2026 (miner.multiverze)",
    "pattern": "[file:hashes.'SHA-256' = '3d594ae09c50f0a63a8b213b6bbdf390f34ddd83900f1e0a9053e17fa20fd643']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=42",
    "id": "indicator--eb763216-07ca-51ee-ab69-e08c203cb894",
@@ -759,17 +780,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 0f6966bada6e20ae\u2026 (trojan.multiverze/tl0101dn26zz)",
    "pattern": "[file:hashes.'SHA-256' = '0f6966bada6e20ae6a8631d066252ca1261f2122d064878e6b4c85e4d4a4e183']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=40",
    "id": "indicator--e3785947-5973-5f09-b850-1fbfdb22eab5",
@@ -780,17 +801,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 9646ec7df450cf35\u2026 (trojan.ircbot/shell)",
    "pattern": "[file:hashes.'SHA-256' = '9646ec7df450cf35e898623f8eb1dd3fe66569730156d0bb055d04ebb5272afc']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=41",
    "id": "indicator--d9bc6d13-59b5-5c9c-906c-81cbd4866550",
@@ -801,17 +822,17 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload b9e643a8e78d2ce7\u2026 (miner.panchan/yxcf4)",
    "pattern": "[file:hashes.'SHA-256' = 'b9e643a8e78d2ce745fbe73eb505c8a0cc49842803077809b2267817979d10b0']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   },
   {
    "confidence": 95,
-   "created": "2026-12-25T13:54:24.000Z",
+   "created": "2026-12-26T13:13:24.000Z",
    "created_by_ref": "identity--fd325abe-1222-5b3a-bb0e-5188607c6819",
    "description": "Payload dropped on honeypot; VirusTotal malicious=50",
    "id": "indicator--c1b67ecf-9bbc-535f-b5ab-e2bdfe755986",
@@ -822,13 +843,13 @@
     "honeypot",
     "malware"
    ],
-   "modified": "2026-12-25T13:54:24.000Z",
+   "modified": "2026-12-26T13:13:24.000Z",
    "name": "Captured payload 94f2e4d8d4436874\u2026 (miner.genericrxss/multiverze)",
    "pattern": "[file:hashes.'SHA-256' = '94f2e4d8d4436874785cd14e6e6d403507b8750852f7f2040352069a75da4c00']",
    "pattern_type": "stix",
    "spec_version": "2.1",
    "type": "indicator",
-   "valid_from": "2026-12-25T13:54:24.000Z"
+   "valid_from": "2026-12-26T13:13:24.000Z"
   }
  ],
  "type": "bundle"
