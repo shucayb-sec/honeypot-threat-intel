@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-26T13:13:25Z",
+  "updated": "2026-12-28T16:46:21Z",
   "source": "https://api.shucayb.com",
   "counts": {
-    "ips": 4,
-    "ips_all": 365,
+    "ips": 3,
+    "ips_all": 371,
     "hashes": 36,
     "urls": 63,
-    "stix_objects": 41
+    "stix_objects": 40
   },
   "thresholds": {
     "min_risk_score": 45,
