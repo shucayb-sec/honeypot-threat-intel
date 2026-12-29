@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-28T16:46:21Z",
+  "updated": "2026-12-29T15:05:40Z",
   "source": "https://api.shucayb.com",
   "counts": {
     "ips": 3,
-    "ips_all": 371,
+    "ips_all": 389,
     "hashes": 36,
     "urls": 63,
     "stix_objects": 40
