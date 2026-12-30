@@ -10,12 +10,12 @@ by GitHub Actions from the public API at `https://api.shucayb.com/feeds/`.
 <!-- STATS:START -->
 | Feed | Indicators |
 |---|---|
-| High-risk IPs | 3 |
+| High-risk IPs | 2 |
 | All attacker IPs | 389 |
 | Hashes | 36 |
 | URLs | 63 |
 
-_Last updated 2026-12-29T15:05:40Z_
+_Last updated 2026-12-30T14:25:22Z_
 <!-- STATS:END -->
 
 ## Feeds
